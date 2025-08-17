@@ -8,7 +8,7 @@ app.use("/api/add-user", addUser)
 app.use("/api/get-user", getUser)
 
 const connectDB = async ()=>{
-    await mongoose.connect("mongodb+srv://20anuppatel:YYVrvSYBr3pEkvmc@cluster0.nezdubt.mongodb.net/practice").then(()=>{
+    await mongoose.connect("Your MongoDB URL").then(()=>{
             console.log("mongoDB connected");
         })
 }
